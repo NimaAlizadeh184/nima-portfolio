@@ -346,10 +346,10 @@ a:hover { color: var(--cobalt-deep); }
 
 /* ---------- Leadership and awards ---------- */
 .lead-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 80px; }
-.lead-list li { padding: 22px 0; border-top: 1px solid #d5dbe5; }
-.lead-list h3 { font-size: 1.06rem; font-weight: 600; color: var(--ink); }
-.lead-meta { font-size: 0.86rem; color: var(--muted); margin: 2px 0 8px; }
-.lead-list p:last-child { font-size: 0.95rem; max-width: 64ch; }
+.lead-list li { padding: 16px 0 16px 16px; border-top: 1px solid #d5dbe5; border-left: 3px solid #4a7fa5; margin-left: 0; }
+.lead-list h3 { font-size: 1.03rem; font-weight: 600; color: var(--ink); }
+.lead-meta { font-size: 0.84rem; color: var(--muted); margin: 2px 0 6px; }
+.lead-list p:last-child { font-size: 0.91rem; max-width: 64ch; color: var(--ink-2); }
 .award-list li {
   display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 16px;
   padding: 18px 0; border-top: 1px solid #d5dbe5;
